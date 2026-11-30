@@ -20,3 +20,6 @@ Open `index.html` in any browser.
 
 ## Tech
 JavaScript (DOM, events, array filter/map), HTML5 (semantic elements), CSS3 (variables, Flexbox, Grid, :target lightbox, dark-mode support)
+
+## Linkedin profile 
+https://www.linkedin.com/in/kautilyashukla15/
